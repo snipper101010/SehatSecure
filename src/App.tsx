@@ -6,6 +6,7 @@ import SideNav from './components/SideNav';
 import LandingPage from './pages/LandingPage';
 import Login from './pages/Login';
 import SignUp from './pages/SignUp';
+import DoctorPortal from './pages/DoctorPortal';
 
 import './App.css';
 
@@ -36,6 +37,7 @@ function App() {
             <Route path="/" element={<LandingPage scrollY={scrollY} />} />
             <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<SignUp />} />
+            <Route path="/doctor-portal" element={<DoctorPortal />} />
           </Routes>
         </AnimatePresence>
       </div>
