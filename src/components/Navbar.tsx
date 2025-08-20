@@ -47,13 +47,16 @@ const Navbar: React.FC<NavbarProps> = ({ onMenuClick }) => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+   <div className="hidden md:flex items-center space-x-8">
             <NavLink href="/#home">Home</NavLink>
             <NavLink href="/#about">About</NavLink>
-            <NavLink href="/#features">Features</NavLink>
+            {/* <NavLink href="/#features"></NavLink> */}
             <NavLink href="/#purpose">Purpose</NavLink>
             <NavLink href="/#steps">How It Works</NavLink>
+            <NavLink href="/doctor-portal"> Doctor Portal</NavLink>
+  
           </div>
+  
 
           {/* Auth Buttons */}
           <div className="hidden md:flex items-center space-x-4">
